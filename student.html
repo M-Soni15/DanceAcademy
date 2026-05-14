@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Excellent Dance Academy - Student Info</title>
+    <style>
+        /* Keeping your existing clean style */
+        body { font-family: 'Segoe UI', sans-serif; padding: 40px; line-height: 1.6; background: #fdfcfd; }
+        h1, h2, h3 { color: #7b2cbf; }
+        .data-box { background: #f4f0f9; padding: 15px; border: 1px solid #d8b4fe; border-radius: 8px; min-height: 50px; }
+        hr { border: 0; border-top: 1px solid #ddd; margin: 30px 0; }
+        
+        /* Logout Button Style */
+        .logout-btn { 
+            float: right; 
+            background: #ff4d6d; 
+            color: white; 
+            border: none; 
+            padding: 10px 20px; 
+            border-radius: 8px; 
+            cursor: pointer; 
+            font-weight: bold;
+        }
+        .logout-btn:hover { background: #c9184a; }
+        
+        button { background: #7b2cbf; color: white; border: none; padding: 10px 15px; border-radius: 5px; cursor: pointer; }
+    </style>
+</head>
+<body>
+    
+    <button class="logout-btn" onclick="logout()">Logout</button>
+    <h1>Student Information</h1>
+    <p>Welcome back, <span id="user-greeting" style="font-weight: bold; color: #7b2cbf;">Student</span>!</p>
+
+    <p>Click <a href="javascript:void(0)" onclick="fetchStudentData()">here</a> to fetch student data from the server.</p>
+    
+    <button onclick="fetchStudentData()">Fetch Student Data</button>
+
+    <hr>
+    <h3>JSON Structure</h3>
+    <pre id="json-output" class="data-box">This will be the student data</pre>
+
+    <hr>
+    <h3>Details</h3>
+    <ul id="list"></ul>
+
+
+    <script>
+        // A. ON LOAD: Show the name we saved during login
+        window.onload = function() {
+            const savedName = localStorage.getItem("user");
+            if (savedName) {
+                document.getElementById("user-greeting").innerText = savedName;
+            } else {
+                // Security: if no one is logged in, send them back to login page
+                window.location.href = "login.html";
+            }
+        };
+
+        // B. FETCH DATA: Talk to your Node.js server
+        async function fetchStudentData() {
+            try {
+                // This calls the route you made in Node.js
+                const response = await fetch('/get-student'); 
+                const data = await response.json();
+                let html = "";
+
+                if (data.length > 0) {
+                    // Show the raw JSON in the box
+                    document.getElementById('json-output').textContent = JSON.stringify(data, null, 2);
+
+                    data.forEach(data => {
+                        html += `<li><strong>Name:</strong> ${data.name}, <strong>Course:</strong>"Bollywood Dance", <strong>ID:</strong> ${data.id}</li>`;
+                    });
+                    document.getElementById('list').innerHTML = html;
+                } else {
+                    document.getElementById('json-output').textContent = "No student data found.";
+                } 
+
+            } catch (error) {
+                console.error("Error:", error);
+                alert("Could not connect to the server.");
+            }
+        }
+
+        // C. LOGOUT: Clear memory and go home
+        function logout() {
+            localStorage.removeItem("user");
+            window.location.href = "login.html"; // Make sure this matches your login filename
+        }
+    </script>
+
+</body>
+</html>

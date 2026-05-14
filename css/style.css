@@ -1,0 +1,183 @@
+
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+        }
+
+        html, body{
+            overflow-x:hidden;
+        }
+
+        body{
+            font-family:'Segoe UI', sans-serif;
+            background:linear-gradient(to right, #ffe0ec, #f3e8ff);
+            color:#222;
+            min-height:100vh;
+            display:flex;
+            flex-direction:column;
+        }
+
+        /* ================= HEADER ================= */
+
+        header{
+            background:linear-gradient(90deg,#ff4d6d,#7b2cbf);
+            color:white;
+            padding:20px;
+        
+            box-shadow:0 4px 10px rgba(0,0,0,0.2);
+        }
+
+        header h1{
+            font-size:48px;
+            letter-spacing:1px;
+        }
+
+        /* ================= MAIN SECTION ================= */
+
+        .main{
+            flex:1;
+            text-align:center;
+            padding: 80px 20px;
+        }
+
+        .main h2{
+            font-size:38px;
+            margin-top:30px;
+            margin-bottom:20px;
+            color:#7b2cbf;
+        }
+
+        .main p{
+            font-size:20px;
+            margin-bottom:40px;
+            padding:0 10px;
+        }
+
+        /* ================= IMAGES ================= */
+
+        .image-row{
+            display:inline-block;
+            width: 100%;
+            height: auto;
+        }
+
+        .image-row img {
+            flex: 1 1 30%;
+            max-width: 100%;
+            height: 350px;
+            object-fit: cover;
+            }
+
+
+
+        /* ================= BUTTONS ================= */
+
+        .buttons{
+            display:flex;
+            justify-content:center;
+            gap:20px;
+            flex-wrap:wrap;
+            margin-top:20px;
+        }
+
+        .buttons a{
+            text-decoration:none;
+            background:#7b2cbf;
+            color:white;
+            padding:15px 30px;
+            border-radius:10px;
+            font-size:18px;
+            transition:0.3s;
+            box-shadow:0 4px 8px rgba(0,0,0,0.2);
+        }
+
+        .buttons a:hover{
+            background:#5a189a;
+            transform:translateY(-3px);
+        }
+
+        /* ================= FOOTER ================= */
+
+        footer{
+            background:#222;
+            color:white;
+            text-align:center;
+            padding:20px;
+        }
+
+        footer p{
+            font-size:14px;
+            color:#ccc;
+        }
+
+        /* ================= TABLET ================= */
+
+        @media screen and (max-width:768px){
+
+            header h1{
+                font-size:30px;
+            }
+
+            .main{
+                padding:40px 15px;
+            }
+
+            .main h2{
+                font-size:28px;
+            }
+
+            .main p{
+                font-size:18px;
+            }
+
+            .buttons{
+                flex-direction:column;
+                align-items:center;
+            }
+
+            .buttons a{
+                width:80%;
+                text-align:center;
+                font-size:18px;
+                padding:14px;
+            }
+
+            .image-row{
+                flex-direction:column;
+            }
+
+            .image-row img{
+                width:90%;
+            }
+        }
+
+        /* ================= MOBILE ================= */
+
+        @media screen and (max-width:480px){
+
+            header h1{
+                font-size:24px;
+            }
+
+            .main h2{
+                font-size:24px;
+            }
+
+            .main p{
+                font-size:16px;
+            }
+
+            .buttons a{
+                width:95%;
+                font-size:16px;
+            }
+        }
+
+.welcome-message {
+  float: right;
+  font-size: 24px;
+  font-weight: 600;
+  color: #be0909;
+  padding: 16px;
+}

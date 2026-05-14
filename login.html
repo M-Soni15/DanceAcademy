@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Excellent Dance Academy</title>
+    
+    <style>
+        *{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(to right, #ffe0ec, #f3e8ff);
+    color:#222;
+    min-height:100vh;
+    display:flex;
+    flex-direction:column;
+}
+
+/* HEADER */
+
+header{
+    background: linear-gradient(90deg,#ff4d6d,#7b2cbf);
+    color:white;
+    padding:20px 40px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.2);
+}
+
+
+header h1{
+    font-size:48px;
+    letter-spacing:1px;
+}
+
+/* MAIN CONTENT */
+
+.main{
+    flex:1;
+    text-align:center;
+    padding:80px 20px;
+}
+
+.main h2{
+    font-size:36px;
+    margin-bottom:20px;
+    color:#7b2cbf;
+}
+
+.main p{
+    font-size:20px;
+    margin-bottom:40px;
+}
+
+
+/* BUTTONS */
+
+.buttons{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+.buttons a{
+    text-decoration:none;
+    background:#7b2cbf;
+    color:white;
+    padding:15px 30px;
+    border-radius:10px;
+    font-size:18px;
+    transition:0.3s;
+    box-shadow:0 4px 8px rgba(0,0,0,0.2);
+}
+
+.buttons a:hover{
+    background:#5a189a;
+    transform:translateY(-3px);
+}
+
+/* FOOTER */
+
+footer{
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+footer p{
+    font-size:14px;
+    color:#ccc;
+}
+
+.login-box{
+    background:white;
+    align-items: center;
+    display: inline-block;
+    padding:40px;
+    width:350px;
+    border-radius:20px;
+}
+
+input{
+    width:100%;
+    padding:12px 15px;
+    margin:12px 0;
+    border:2px solid #d8b4fe;
+    border-radius:12px;
+    font-size:16px;
+    outline:none;
+    transition:0.3s;
+}
+
+input:focus{
+    border-color:#7b2cbf;
+    box-shadow:0 0 10px rgba(123,44,191,0.3);
+}
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Excellent Dance Academy</h1>
+    </header>
+<section class="main">
+
+<h2>Sign In</h2>
+<div class="login-box">
+<input type="text" id="username" placeholder="Username">
+<br><br>
+
+<input type="password" id="password" placeholder="Password">
+<br><br>
+
+<div class="buttons" onclick="login()">
+    <a href="#">Log In</a>
+</div>
+<div style="margin-top:20px;">
+    <a href="register.html">Don't have an account? Register</a>
+</div>
+
+<script>
+
+async function login() {
+    const username = document.getElementById("username").value;
+    const password = document.getElementById("password").value;
+
+    const response = await fetch("/login", {
+        method: "POST",
+        headers: {
+            "Content-Type": "application/json"
+        },
+        body: JSON.stringify({
+            username,
+            password
+        })
+    });
+
+    const data = await response.json();
+    if (data === null) {
+        alert("Invalid username or password");
+        return;
+    }
+    
+    // 1. SAVE USERNAME TO LOCAL STORAGE
+    localStorage.setItem("user", data.username);
+    
+    alert("Welcome " + data.username);
+
+    // 2. REDIRECT
+    if (data.role === "student") {
+        window.location.href = "index.html";
+    } else if (data.role === "admin") {
+        window.location.href = "admin.html";
+    } else {
+        alert("Invalid role");
+    }
+}
+</script>
+
+</section>
+    <footer>
+    <p>© 2026 Excellent Dance Academy | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>

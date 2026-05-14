@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<link rel="stylesheet" href="css/style.css">
+
+<head>
+    <meta charset="UTF-8">
+
+    <!-- IMPORTANT FOR MOBILE -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Excellent Dance Academy</title>
+
+</head>
+
+<body>
+
+    <!-- HEADER -->
+
+    <header>
+        <h1>Excellent Dance Academy</h1>
+    </header>
+
+    <!-- MAIN CONTENT -->
+
+    <section class="main">
+
+        <div class="welcome-message">
+        <script>
+            if (localStorage.getItem("user")) {
+                document.write("Welcome, " + localStorage.getItem("user") + "!" 
+                + "<br><a href='index.html' onclick='logout()' style='color:#090707; text-decoration:none; float:right; font-size: 16px;'>Logout</a>");
+            }
+
+            function logout() {
+                localStorage.removeItem("user");
+            }
+        </script>
+        
+        </div>
+
+        <!-- IMAGES -->
+
+        <div class="image-row">
+
+            <img src="images/Ballet 2.png" alt="Ballet Dance">
+
+            <img src="images/Bollywood.png" alt="Bollywood Dance">
+
+            <img src="images/Hip Hop.png" alt="Hip Hop Dance">
+
+        </div>
+
+        <!-- TEXT -->
+
+        <h2>Welcome to Excellent Dance Academy!</h2>
+
+        <p>
+            Learn Hip-Hop, Ballet, Bollywood, and more with professional instructors!
+        </p>
+
+        <!-- BUTTONS -->
+
+        <div class="buttons">
+
+            <a href="login.html">Login</a>
+
+            <a href="classDetails.html">View Classes</a>
+
+            <a href="contact.html">Contact Us</a>
+
+            <a href="AboutTheAcademy.html">About Us</a>
+
+        </div>
+
+    </section>
+
+    <!-- FOOTER -->
+
+    <footer>
+        <p>© 2026 Excellent Dance Academy | All Rights Reserved</p>
+    </footer>
+
+</body>
+
+</html>

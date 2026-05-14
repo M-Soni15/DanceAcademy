@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Excellent Dance Academy</title>
+    
+    <style>
+        *{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(to right, #ffe0ec, #f3e8ff);
+    color:#222;
+    min-height:100vh;
+    display:flex;
+    flex-direction:column;
+}
+
+/* HEADER */
+
+header{
+    background: linear-gradient(90deg,#ff4d6d,#7b2cbf);
+    color:white;
+    padding:20px 40px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.2);
+}
+
+
+header h1{
+    font-size:48px;
+    letter-spacing:1px;
+}
+
+/* MAIN CONTENT */
+
+.main{
+    flex:1;
+    text-align:center;
+    padding:80px 20px;
+}
+
+.main h2{
+    font-size:36px;
+    margin-bottom:20px;
+    color:#7b2cbf;
+}
+
+.main p{
+    font-size:20px;
+    margin-bottom:40px;
+}
+
+/* BUTTONS */
+
+.buttons{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+.buttons a{
+    text-decoration:none;
+    background:#7b2cbf;
+    color:white;
+    padding:15px 30px;
+    border-radius:10px;
+    font-size:18px;
+    transition:0.3s;
+    box-shadow:0 4px 8px rgba(0,0,0,0.2);
+}
+
+.buttons a:hover{
+    background:#5a189a;
+    transform:translateY(-3px);
+}
+
+/* FOOTER */
+
+footer{
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+footer p{
+    font-size:14px;
+    color:#ccc;
+}
+
+.login-box{
+    background:white;
+    align-items: center;
+    display: inline-block;
+    padding:40px;
+    width:350px;
+    border-radius:20px;
+}
+
+input{
+    width:100%;
+    padding:12px 15px;
+    margin:12px 0;
+    border:2px solid #d8b4fe;
+    border-radius:12px;
+    font-size:16px;
+    outline:none;
+    transition:0.3s;
+}
+
+input:focus{
+    border-color:#7b2cbf;
+    box-shadow:0 0 10px rgba(123,44,191,0.3);
+}
+
+        .details-box{
+            max-width:600px;
+            margin:auto;
+            background:white;
+            padding:30px;
+            border-radius:12px;
+            box-shadow:0 2px 10px rgba(0,0,0,0.1);
+        }
+        .details-box h1{
+            color:#bf2c9d;
+            margin-bottom:20px;
+            font-size: 25px;
+        }
+        .details-box p{
+            font-size:18px;
+            margin-bottom:10px;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+
+    <header>
+        <h1>Excellent Dance Academy</h1>
+    </header>
+
+    <!-- MAIN -->
+
+<section class="main">
+
+    <h2>Available Classes</h2>
+
+<div class="details-box">
+    <h1>Bollywood  Dance For Adults</h1>
+
+    <p><strong>Style:</strong> Bollywood Dance</p>
+
+    <p><strong>Instructor:</strong> Madhuri Soni</p>
+
+    <p><strong>Day:</strong> Monday</p>
+
+    <p><strong>Time:</strong> 6:00 PM</p>
+
+    <p><strong>Available Spots:</strong> 15</p>
+
+    <div class="buttons" onclick="enrollClass()">
+        <a href="#">Enroll Now</a>
+    </div>
+</div>
+    <br><br>
+<div class="details-box">
+<h1>Ballet Dance For Kids</h1>
+
+    <p><strong>Style:</strong> Ballet</p>
+
+    <p><strong>Instructor:</strong> Tom Taylor</p>
+
+    <p><strong>Day:</strong> Monday</p>
+
+    <p><strong>Time:</strong> 6:00 PM</p>
+
+    <p><strong>Available Spots:</strong> 15</p>
+
+    <div class="buttons" onclick="enrollClass()">
+        <a href="#">Enroll Now</a>
+    </div>
+</div>
+<br><br>
+
+<div class="details-box">
+    <h1>Salsa Dance For Adults</h1>
+
+    <p><strong>Style:</strong> Salsa</p>
+
+    <p><strong>Instructor:</strong> Tom Taylor</p>
+
+    <p><strong>Day:</strong> Monday</p>
+
+    <p><strong>Time:</strong> 6:00 PM</p>
+
+    <p><strong>Available Spots:</strong> 15</p>
+
+    <div class="buttons" onclick="enrollClass()">
+        <a href="#">Enroll Now</a>
+    </div>
+</div>
+    <br><br>
+
+    <div class="details-box">
+    <h1>HIP Hop Dance For Kids</h1>
+
+    <p><strong>Style:</strong> HIP Hop</p>
+
+    <p><strong>Instructor:</strong> Madhuri Soni</p>
+
+    <p><strong>Day:</strong> Monday</p>
+
+    <p><strong>Time:</strong> 6:00 PM</p>
+
+    <p><strong>Available Spots:</strong> 15</p>
+
+    <div class="buttons" onclick="enrollClass()">
+        <a href="#">Enroll Now</a>
+    </div>
+</div>
+
+<script>
+
+function enrollClass(){
+    window.location = "classes.html";
+}
+
+</script>
+
+    <!-- FOOTER -->
+
+
+</section>
+
+    <footer>
+        <p>© 2026 Excellent Dance Academy | All Rights Reserved</p>
+    </footer>
+</body>
+</html>

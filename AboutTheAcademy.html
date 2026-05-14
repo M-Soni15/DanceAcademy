@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Excellent Dance Academy</title>
+
+     <style>
+        *{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+body{
+
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(to right, #ffe0ec, #f3e8ff);
+    color:#222;
+    min-height:100vh;
+    display:flex;
+    flex-direction:column;
+}  
+/* HEADER */
+
+header{
+    background: linear-gradient(90deg,#ff4d6d,#7b2cbf);
+    color:white;
+    padding:20px 40px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.2);
+} 
+header h1{
+    font-size:48px;
+    letter-spacing:1px;
+}
+/* MAIN CONTENT */
+
+.main{
+    flex:1;
+    text-align:center;
+    padding:80px 20px;
+}
+
+.main h2{
+    font-size:36px;
+    margin-bottom:20px;
+    color:#7b2cbf;
+}
+
+.main p{
+    font-size:20px;
+    margin-bottom:40px;
+}
+/* BUTTONS */
+
+.buttons{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+.buttons a{
+    text-decoration:none;
+    background:#7b2cbf;
+    color:white;
+    padding:15px 30px;
+    border-radius:10px;
+    font-size:18px;
+    transition:0.3s;
+    box-shadow:0 4px 8px rgba(0,0,0,0.2);
+}
+
+.buttons a:hover{
+    background:#5a189a;
+    transform:translateY(-3px);
+}
+/* FOOTER */
+
+footer{
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+footer p{
+    font-size:14px;
+    color:#ccc;
+}
+
+/* INSTRUCTORS */
+
+.instructors-section{
+    padding:70px 20px;
+    background:white;
+}
+
+.section-title{
+    text-align:center;
+    font-size:40px;
+    color:#7b2cbf;
+    margin-bottom:50px;
+}
+
+.instructors{
+    display:grid;
+    grid-template-columns:repeat(auto-fit, minmax(280px,1fr));
+    gap:30px;
+    max-width:1200px;
+    margin:auto;
+}
+
+.instructor-card{
+    background:#fff0f6;
+    border-radius:20px;
+    overflow:hidden;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+    transition:0.3s;
+}
+
+.instructor-card:hover{
+    transform:translateY(-10px);
+}
+
+.instructor-card img{
+    width: 100%;
+    height: 500px;
+    object-fit:cover;
+}
+
+.instructor-info{
+    padding:25px;
+    text-align:center;
+}
+
+.instructor-info h3{
+    color:#7b2cbf;
+    margin-bottom:10px;
+    font-size:28px;
+}
+
+.instructor-info h4{
+    color:#ff4d6d;
+    margin-bottom:15px;
+}
+
+.instructor-info p{
+    font-size:17px;
+    line-height:1.6;
+}
+
+/* VIDEO SECTION */
+
+.video-section{
+    padding:80px 20px;
+}
+
+.video-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(350px,1fr));
+    gap:30px;
+    max-width:1200px;
+    margin:auto;
+}
+
+.video-box{
+    background:white;
+    padding:15px;
+    border-radius:20px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+.video-box iframe{
+    width:100%;
+    height:250px;
+    border:none;
+    border-radius:15px;
+}
+
+        </style>
+        </head>
+<body>
+    <header
+
+<h1>Excellent Dance Academy</h1>
+    </header>
+    <section class="main">
+        <h2>About The Academy</h2>
+        <p>At Excellent Dance Academy, we are passionate about nurturing talent and fostering a love for dance. Our academy offers a wide range of dance styles, including ballet, hip-hop, contemporary, jazz, and more. With experienced instructors and a supportive environment, we aim to help our students reach their full potential and express themselves through the art of dance.</p>
+         <p>We specialize in  Bollywood and Ballet Kids Programs.</p>
+        <p>Whether you're a beginner looking to explore dance for the first time or an experienced dancer seeking to refine your skills, our academy provides classes for all levels. We believe in the power of dance to inspire confidence, creativity, and discipline, and we are dedicated to creating a welcoming community where everyone can thrive.</p>
+        <p>Join us at Excellent Dance Academy and embark on a journey of self-expression, growth, and fun through the art of dance!</p>
+    </section>
+
+<!-- INSTRUCTORS -->
+
+<section class="instructors-section">
+
+    <h2 class="section-title">Meet Our Instructors</h2>
+
+    <div class="instructors">
+
+        <!-- Instructor 1 -->
+
+        <div class="instructor-card">
+
+            <img src="images/Image Dancer.png" alt="Instructor">
+
+            <div class="instructor-info">
+
+                <h3>Madhuri Soni</h3>
+
+                <h4>Bollywood/Salsa Adult Program Coach</h4>
+
+                <p>
+                  Madhuri has over 8 years of dance teaching experience
+                    and specializes in choreography, stage performance,
+                    and freestyle dance.
+                </p>
+
+            </div>
+
+        </div>
+
+        <!-- Instructor 2 -->
+
+        <div class="instructor-card">
+
+            <img src="images/Image Dancer2.png" alt="Instructor">
+
+            <div class="instructor-info">
+
+                <h3>Tom Taylor</h3>
+
+                <h4>Ballet/Hip Hop & Kids Program Coach</h4>
+
+                <p>
+                    Tom is passionate about teaching kids and has over 10 years of experience in ballet instruction. He focuses on technique, creativity,
+                    and helping students improve flexibility,
+                    confidence, and stage presence.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+<!-- YOUTUBE VIDEOS -->
+
+<section class="video-section">
+
+    <h2 class="section-title">Dance Performances</h2>
+
+    <div class="video-container">
+
+        <!-- VIDEO 1 -->
+
+        <div class="video-box">
+
+            <iframe
+            src="https://www.youtube.com/embed/I9V-68VS1SM"
+            allowfullscreen>
+            </iframe>
+
+        </div>
+
+        <!-- VIDEO 2 -->
+
+        <div class="video-box">
+
+            <iframe
+            src="https://www.youtube.com/embed/oK9v4ci-16c"
+            allowfullscreen>
+            </iframe>
+
+        </div>
+
+    </div>
+ <!-- VIDEO 3 -->
+
+        <div class="video-box">
+
+            <iframe
+            src="https://www.youtube.com/embed/t_clXFnHJEU"
+            allowfullscreen>
+            </iframe>
+
+        </div>
+
+        
+
+</div>
+ <!-- VIDEO 4 -->
+
+        <div class="video-box">
+
+            <iframe
+            src="https://www.youtube.com/embed/cjvpVf8uC-Q"
+            allowfullscreen>
+            </iframe>
+
+        </div>
+
+
+</section>
+<!-- FOOTER -->
+
+<footer>
+
+    <p>
+        © 2026 Excellent Dance Academy | All Rights Reserved
+    </p>
+
+</footer>
+
+</body>
+</html>
